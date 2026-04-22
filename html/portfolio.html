@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="D:\portfolio\css\pstyle.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+<!--Header-->
+<header>
+    <nav class="navbar">
+     
+        <!--logo-->
+        <div class="logo">
+         <h1>A`laa Adel</h1>
+        </div>
+
+<!--links-->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+    </nav>
+</header>
+<!--About-->
+<section class="home bd-grid" id="home">
+    <div class="home__data">
+        <h1 class="home__title">
+            Hi, I'm <span class="home__name">A'laa</span><br>
+            <span class="home__role">Data Scientist & Programmer</span>
+        </h1>
+
+        <div class="home__description">
+            <p>
+                I am a <strong>Business Information Systems</strong> graduate with a passion for turning raw data into actionable insights. 
+                As an AI enthusiast, I bridge the gap between business needs and technical solutions by building intelligent models.
+            </p>
+        </div>
+        
+        <a href="#contact" class="button">Contact Me</a>
+    </div>
+
+    <div class="image_about">
+        <img src="D:\portfolio\images\202011_04.jpg" alt="">
+    </div>
+</section>
+<!--skills-->
+<section class="skills section" id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills__container bd-grid">
+        <div class="skills__content">
+            <h3 class="skills__subtitle">Programming & Databases</h3>
+            
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxl-python skills__icon'></i>
+                    <span class="skills__name">Python (Data Science)</span>
+                </div>
+            </div>
+
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxs-data skills__icon'></i>
+                    <span class="skills__name">SQL & Database Design</span>
+                </div>
+            </div>
+
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxs-spreadsheet skills__icon'></i>
+                    <span class="skills__name">Advanced Excel (Data Analysis)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills__content">
+            <h3 class="skills__subtitle">AI & Data Science</h3>
+            
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxs-brain skills__icon'></i>
+                    <span class="skills__name">Machine Learning (Random Forest, IQR)</span>
+                </div>
+            </div>
+
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxs-network-chart skills__icon'></i>
+                    <span class="skills__name">Neural Networks (ANN)</span>
+                </div>
+            </div>
+
+            <div class="skills__data">
+                <div class="skills__names">
+                    <i class='bx bxs-bar-chart-alt-2 skills__icon'></i>
+                    <span class="skills__name">Power BI & Data Visualization</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--projects-->
+<section class="work section" id="portfolio">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="work__container bd-grid">
+
+       <div class="work__card">
+    <div class="work__img">
+        <img src="D:\portfolio\images\expectancy.jpg" alt="Life Expectancy EDA">
+    </div>
+    <div class="work__data">
+        <h3 class="work__title">Life Expectancy EDA & Cleaning</h3>
+        <p class="work__description">
+            A professional data cleaning and Exploratory Data Analysis project. 
+            Focused on handling missing values, identifying outliers with IQR, and visualizing correlations to uncover factors affecting global life expectancy.
+        </p>
+        <div class="work__links">
+            <a href="https://www.kaggle.com/code/alaaadelragabsaudi/life-expectancy-data-cleaning-eda" target="_blank" class="work__link">
+                <i class='bx bx-link-external'></i> Kaggle Notebook
+            </a>
+            
+        </div>
+    </div>
+</div>
+
+     <div class="work__card">
+    <div class="work__img">
+        <img src="D:\portfolio\images\x_ray.jpg" alt="Chest X-Ray CNN Project">
+    </div>
+    <div class="work__data">
+        <h3 class="work__title">Medical Imaging: Chest X-Ray CNN</h3>
+        <p class="work__description">
+            An advanced Deep Learning project implementing <strong>Convolutional Neural Networks (CNN)</strong> to automate the detection of Pneumonia from medical images, achieving high performance in medical diagnosis.
+        </p>
+        <div class="work__links">
+            <a href="https://www.kaggle.com/code/alaaadelragabsaudi/chest-x-ray-cnn" target="_blank" class="work__link">
+                <i class='bx bx-link-external'></i> Kaggle Notebook
+            </a>
+           
+        </div>
+    </div>
+</div>
+       <div class="work__card">
+    <div class="work__img">
+        <img src="D:\portfolio\images\brain.png" alt="Brain Tumor Detection">
+    </div>
+    <div class="work__data">
+        <h3 class="work__title">Brain Tumor Detection (CNN)</h3>
+        <p class="work__description">
+            A high-impact Deep Learning application utilizing <strong>CNN architectures</strong> to identify brain tumors from MRI scans. The project demonstrates proficiency in image preprocessing and neural network optimization.
+        </p>
+        <div class="work__links">
+            <a href="https://www.kaggle.com/code/alaaadelragabsaudi/brain-tumor-detection-using-cnn" target="_blank" class="work__link">
+                <i class='bx bx-link-external'></i> Kaggle Notebook
+            </a>
+            
+        </div>
+    </div>
+</div>
+
+<div class="work__card">
+    <div class="work__img">
+        <img src="D:\portfolio\images\churn.png" alt="Customer Churn Prediction">
+    </div>
+    <div class="work__data">
+        <h3 class="work__title">Bank Customer Churn Prediction</h3>
+        <p class="work__description">
+            A Classification project focused on predicting customer turnover in the banking sector. Implemented feature engineering and classification algorithms to identify high-risk customers.
+        </p>
+        <div class="work__links">
+            <a href="https://www.kaggle.com/code/alaaadelragabsaudi/churn-modelling-ml" target="_blank" class="work__link"><i class='bx bx-link-external'></i> Kaggle</a>
+        </div>
+    </div>
+</div>
+
+<div class="work__card">
+    <div class="work__img">
+        <img src="D:\portfolio\images\Loan.jpg" alt="Loan Approval Prediction">
+    </div>
+    <div class="work__data">
+        <h3 class="work__title">Automated Loan Approval System</h3>
+        <p class="work__description">
+            Predicting loan eligibility using historical applicant data. This project covers data preprocessing, handling class imbalance, and evaluating model precision and recall.
+        </p>
+        <div class="work__links">
+            <a href="https://www.kaggle.com/code/alaaadelragabsaudi/loan-approval" target="_blank" class="work__link"><i class='bx bx-link-external'></i> Kaggle</a>
+        </div>
+    </div>
+</div>
+
+<div class="work__card">
+    <div class="work__img">
+        <img src="D:\portfolio\images\real_estate.jpg" alt="Real Estate Price Prediction">
+    </div>
+    <div class="work__data">
+        <h3 class="work__title">Real Estate Price Prediction</h3>
+        <p class="work__description">
+            Applying <strong>Supervised Learning</strong> techniques (Regression) to forecast housing prices. Analyzed key features like location and size to build an accurate valuation model.
+        </p>
+        <div class="work__links">
+            <a href="https://www.kaggle.com/code/alaaadelragabsaudi/real-estate-supervised" target="_blank" class="work__link"><i class='bx bx-link-external'></i> Kaggle</a>
+        </div>
+    </div>
+</div>
+
+<div class="work__card">
+    <div class="work__img">
+        <img src="D:\portfolio\images\Risk .png" alt="Diabetes Prediction">
+    </div>
+    <div class="work__data">
+        <h3 class="work__title">Diabetes Risk Classification</h3>
+        <p class="work__description">
+            Diagnostic analysis of the Diabetes dataset to predict health risks. Includes exploratory data analysis (EDA) and the implementation of predictive models for preventive healthcare.
+        </p>
+        <div class="work__links">
+            <a href="https://www.kaggle.com/code/alaaadelragabsaudi/diabetes-dataset" target="_blank" class="work__link"><i class='bx bx-link-external'></i> Kaggle</a>
+        </div>
+    </div>
+</div>
+    </div>
+</section>
+
+<!--footer-->
+<footer class="footer" id="contact">
+    <div class="footer__container bd-grid">
+        <div class="footer__content">
+            <h3 class="footer__subtitle">Get in Touch</h3>
+            <p class="footer__text">
+                <i class='bx bx-envelope'></i> alaa.adel@email.com<br>
+                <i class='bx bx-map'></i> Cairo, Egypt
+            </p>
+        </div>
+
+        <div class="footer__content">
+            <h3 class="footer__subtitle">Social Networks</h3>
+            <div class="footer__socials">
+                <a href="https://www.linkedin.com/in/alaa-adel-saudi/" target="_blank" class="footer__social-link"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/alaaadelsaudi" target="_blank" class="footer__social-link"><i class='bx bxl-github'></i></a>
+               <a href="https://www.kaggle.com/alaaadelragabsaudi" target="_blank" class="footer__social-link"><i class='bx bxl-meta'></i></a>
+            </div>
+        </div>
+
+        <div class="footer__content">
+            <h3 class="footer__subtitle">Legal</h3>
+            <p class="footer__copy">
+                &#169; 2026 <strong>A'laa Adel</strong>.<br>
+                All rights reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

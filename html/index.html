@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="D:\portfolio\css\style.css">
+</head>
+<body>
+
+
+<form id="loginForm">
+    <h2>Login</h2>
+
+    <label>Email:</label><br>
+    <input type="text" id="email"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="password"><br><br>
+
+    <button type="submit">Login</button>
+
+    <p id="error"></p>
+</form>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let email = document.getElementById("email").value.trim();
+    let password = document.getElementById("password").value.trim();
+    let error = document.getElementById("error");
+
+    error.innerHTML = "";
+
+    
+    if (email === "" || password === "") {
+        error.innerHTML = "This field is required";
+        return;
+    }
+
+    
+    let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,}$/;
+    if (!email.match(emailPattern)) {
+        error.innerHTML = "Invalid email address";
+        return;
+    }
+
+    
+    if (password.length < 8) {
+        error.innerHTML = "The password must be at least 8 characters long";
+        return;
+    }
+
+   
+    alert("successfully");
+
+    
+   window.location.href ="D:/portfolio/html/portfolio.html";
+});
+</script>
+
+</body>
+</html>
+</body>
+</html>
